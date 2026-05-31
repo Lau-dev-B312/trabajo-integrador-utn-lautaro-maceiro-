@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Integrador UTN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="#" class="logo-link" aria-label="Volver al inicio">
+                    <img src="assets/Logo Nave.jpg" alt="Nave Logo Desktop" class="logo-img logo-desktop">
+                    <img src="assets/LogoNave-Mobile.jpg" alt="Nave Logo Mobile" class="logo-img logo-mobile">
+                </a>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#" class="nav-link">Cobros</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Beneficios</a></li>
+                        <li class="nav-separator" aria-hidden="true"></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-right">
+                <div class="actions-container" id="actionsContainer">
+                    <a href="#" class="btn btn-outline">Espacio Nave</a>
+                    <a href="#" class="btn btn-solid">Entrar a Nave</a>
+                </div>
+
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"
+                    aria-controls="mobileOverlay">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <div class="welcome-container">
+                <h1 class="welcome-title">Te damos la bienvenida al vuelo de tu negocio</h1>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon-wrapper">
+                            <img src="assets/viaja liviano de comisiones.png" alt="Icono Viajá liviano de comisiones"
+                                class="feature-icon">
+                        </div>
+                        <h3 class="feature-card-title">Viajá liviano de comisiones</h3>
+                        <p class="feature-card-desc">Vos elegís cuándo acreditar la plata de tus ventas, siempre con
+                            comisiones bajas.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-wrapper">
+                            <img src="assets/promociones que se adaptan a vos.png"
+                                alt="Icono Promociones que se adaptan a vos" class="feature-icon">
+                        </div>
+                        <h3 class="feature-card-title">Promociones que se adaptan a vos</h3>
+                        <p class="feature-card-desc">Activá combos, cuotas o beneficios cuándo y cómo quieras, según lo
+                            que tu negocio necesite.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-wrapper">
+                            <img src="assets/todo el control desde la cabina.png"
+                                alt="Icono Todo el control desde la cabina" class="feature-icon">
+                        </div>
+                        <h3 class="feature-card-title">Todo el control desde la cabina</h3>
+                        <p class="feature-card-desc">Centralizás la información clave en un solo lugar, con acceso en
+                            tiempo real para vos y tu equipo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cobros-section">
+            <div class="cobros-container">
+                <h2 class="cobros-title">Cobrá como querés, donde querés.</h2>
+
+                <div class="cobros-cards-container">
+                    <div class="cobro-row">
+                        <div class="cobro-text">
+                            <h3 class="cobro-card-title">QR</h3>
+                            <p class="cobro-card-desc">Simple e interoperable, cobrás con dinero en cuenta o tarjeta,
+                                desde cualquier billetera desde tu mostrador, web, factura o punto de venta.</p>
+                            <a href="#" class="btn-link">Conocer más <span class="arrow">&gt;</span></a>
+                        </div>
+                        <div class="cobro-image-container">
+                            <div class="circle-bg"></div>
+                            <img src="assets/QR.png" alt="QR de Pago Interoperable" class="cobro-img">
+                        </div>
+                    </div>
+
+                    <div class="cobro-row row-reverse">
+                        <div class="cobro-text">
+                            <h3 class="cobro-card-title">Terminal Nave Point</h3>
+                            <p class="cobro-card-desc">Aceptá pagos con tarjetas (contactless, con tecnología NFC) o QR
+                                y resolvé cada venta con autonomía, estés donde estés.</p>
+                            <a href="#" class="btn-link">Conocer más <span class="arrow">&gt;</span></a>
+                        </div>
+                        <div class="cobro-image-container">
+                            <div class="circle-bg"></div>
+                            <img src="assets/terminal con nave point.png" alt="Terminal Nave Point" class="cobro-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo-row">
+                <a href="#" class="footer-logo-link" aria-label="Ir al inicio">
+                    <img src="assets/LogoNave-Mobile.jpg" alt="Nave Logo" class="footer-logo-img">
+                </a>
+            </div>
+
+            <nav class="footer-nav" aria-label="Navegación del pie de página">
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Nave</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Cobrá con Nave</a></li>
+                        <li><a href="#" class="footer-link">Entrar a Nave</a></li>
+                        <li><a href="#" class="footer-link">Abrir cuenta en Galicia</a></li>
+                        <li><a href="#" class="footer-link">Comisiones</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Cobros</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link footer-link-accent">QR</a></li>
+                        <li><a href="#" class="footer-link">Cobros online</a></li>
+                        <li><a href="#" class="footer-link footer-link-accent">Link de pago</a></li>
+                        <li><a href="#" class="footer-link">Nave Point</a></li>
+                        <li><a href="#" class="footer-link">Integraciones</a></li>
+                        <li><a href="#" class="footer-link">Nave Developers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Beneficios</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Promociones</a></li>
+                        <li><a href="#" class="footer-link">Plan Simple</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Te puede interesar</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link footer-link-accent">Galicia</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="footer-divider" aria-hidden="true"></div>
+        </div>
+    </footer>
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-overlay-content">
+            <nav class="mobile-nav">
+                <a href="#" class="mobile-nav-link">Cobros</a>
+                <a href="#" class="mobile-nav-link">Beneficios</a>
+            </nav>
+            <div class="mobile-actions">
+                <a href="#" class="mobile-btn mobile-btn-outline">Espacio Nave</a>
+                <a href="#" class="mobile-btn mobile-btn-solid">Entrar a Nave</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const body = document.body;
+
+        menuToggle.addEventListener('click', () => {
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+            menuToggle.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+            body.classList.toggle('no-scroll');
+        });
+
+        const overlayLinks = mobileOverlay.querySelectorAll('a');
+        overlayLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+                body.classList.remove('no-scroll');
+            });
+        });
+    </script>
+</body>
+
+</html>
